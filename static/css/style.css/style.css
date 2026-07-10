@@ -1,0 +1,14 @@
+body{
+    background:#f5f7fa;
+}
+
+.card{
+    border-radius:15px;
+}
+
+h1{
+    font-weight:bold;
+}
+footer{
+    margin-top:60px;
+}
